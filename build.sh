@@ -69,6 +69,7 @@ make \
 make \
     CROSS_COMPILE="${CROSS_COMPILE}" \
     CC="${CC}" \
+	KCFLAGS="-Wno-unused-function" \
     O="${OUT_DIR}" \
     -j"$(nproc)"
 
