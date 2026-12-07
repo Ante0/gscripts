@@ -211,6 +211,10 @@ patch_susfs_ksu() {
 	apply_patch_optional \
 		"$KERNEL_REPO/KernelSU" \
 		"$KERNEL_REPO/susfs4ksu/kernel_patches/KernelSU/10_enable_susfs_for_ksu.patch"
+
+        apply_patch_optional \
+                "$KERNEL_REPO/KernelSU" \
+                "$KERNEL_REPO/sultan_patches/ksud_temp_patch.patch"
 }
 
 patch_susfs_ksu_next() {
@@ -277,6 +281,10 @@ patch_susfs_ksu_next() {
         apply_patch_optional \
                 "$KERNEL_REPO/KernelSU-Next" \
                 "$KERNEL_REPO/kernel_patches/next/susfs_fix_patches/v2.2.0/overwrite_hook_mode.patch"
+
+        apply_patch_optional \
+                "$KERNEL_REPO/KernelSU-Next" \
+                "$KERNEL_REPO/sultan_patches/ksud_temp_patch.patch"
 }
 
 patch_sultan() {
