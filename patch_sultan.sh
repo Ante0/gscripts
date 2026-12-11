@@ -211,6 +211,11 @@ patch_susfs_ksu() {
 	apply_patch_optional \
 		"$KERNEL_REPO/KernelSU" \
 		"$KERNEL_REPO/susfs4ksu/kernel_patches/KernelSU/10_enable_susfs_for_ksu.patch"
+
+	msg "Temporary fix, will removed when upstreamed"
+    apply_patch_optional \
+        "$KERNEL_REPO/KernelSU" \
+        "$KERNEL_REPO/sultan_patches/temporary_fix.patch"
 }
 
 patch_susfs_ksu_next() {
@@ -227,6 +232,11 @@ patch_susfs_ksu_next() {
 	apply_patch_optional \
 		"$KERNEL_REPO/KernelSU-Next" \
 		"$KERNEL_REPO/susfs4ksu/kernel_patches/KernelSU/10_enable_susfs_for_ksu.patch"
+
+	msg "Temporary fix, will removed when upstreamed"
+    apply_patch_optional \
+        "$KERNEL_REPO/KernelSU-Next" \
+        "$KERNEL_REPO/sultan_patches/temporary_fix.patch"
 
 	msg "Applying KernelSU-Next compatibility fixes"
 
