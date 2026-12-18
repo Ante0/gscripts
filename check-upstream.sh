@@ -17,7 +17,7 @@ PROFILE="${1:-standard}"
 
 case "$PROFILE" in
     standard)
-        RELEASE_TAG="Every-other-day"
+        RELEASE_TAG="Weekly"
         RELEASE_TITLE="Automated Build"
         MATRIX_BRANCHES=(
             17.0.0-cp2a
@@ -26,7 +26,7 @@ case "$PROFILE" in
         )
         ;;
     lts)
-        RELEASE_TAG="Every-other-day-LTS"
+        RELEASE_TAG="Weekly-LTS"
         RELEASE_TITLE="Automated LTS Build"
         MATRIX_BRANCHES=(
             17.0.0-cp3a-lts
